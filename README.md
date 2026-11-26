@@ -28,13 +28,13 @@ interfaces and a React Native mobile app.
 
 ### GitHub stats
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=juliomc717&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=github_dark" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juliomc717&layout=compact&langs_count=8&hide_border=true&theme=github_dark" alt="Top languages" />
+  <center>
+  <img src="https://streak-stats.demolab.com?user=juliomc717&hide_border=true&theme=github-dark-blue&v=2" alt="Contribution streak" />
+  </center>
 </p>
-
-<img src="https://streak-stats.demolab.com?user=juliomc717&hide_border=true&theme=github-dark-blue" alt="Contribution streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=juliomc717&hide_border=true&theme=github-compact" alt="Contribution graph" width="100%" />
+<center>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=juliomc717&hide_border=true&theme=github-compact&v=2" alt="Contribution graph" width="100%" />
+</center>
 
 ### Get in touch
 📍 <La Paz, Bolivia> · 💼 [LinkedIn](https://www.linkedin.com/in/julio-martinez-cortes-79a45aa7) · ✉️ <juliomc616@gmail.com>
