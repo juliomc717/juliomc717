@@ -27,14 +27,23 @@ interfaces and a React Native mobile app.
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
 ### GitHub stats
-<p>
-  <center>
-  <img src="https://streak-stats.demolab.com?user=juliomc717&hide_border=true&theme=github-dark-blue&v=2" alt="Contribution streak" />
-  </center>
-</p>
+<br/>
 <center>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=juliomc717&hide_border=true&theme=github-compact&v=2" alt="Contribution graph" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=juliomc717&hide_border=true&theme=github-dark-blue&v=2" alt="Contribution streak" />
 </center>
+
+### Languages I work with
+<sub>From my commits over the last year (377 commits across 7 private repos).</sub>
+
+```text
+Ruby         ███████████████████████████████▏  62.4 %
+TypeScript   ███████████                        22.1 %
+Vue          ████▏                               8.4 %
+SQL          █▌                                  3.1 %
+HTML         █▏                                  2.3 %
+CSS          ▍                                   0.8 %
+JavaScript   ▍                                   0.7 %
+```
 
 ### Get in touch
 📍 <La Paz, Bolivia> · 💼 [LinkedIn](https://www.linkedin.com/in/julio-martinez-cortes-79a45aa7) · ✉️ <juliomc616@gmail.com>
